@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive learning website about three UML diagrams with theory, drawings and a Library Management System project example.">
+  <title>UML Studio | Software Modeling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">U</span><span>UML<span class="brand-light">Studio</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#overview">Overview</a><a href="#usecase">Use Case</a><a href="#class">Class</a><a href="#sequence">Sequence</a><a href="#details">Detailed Notes</a><a href="#walkthrough">Case Study</a><a href="#references">References</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☼</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> SOFTWARE ENGINEERING · UML</div>
+        <h1>Understand the system.<br><span>Visualize the design.</span></h1>
+        <p class="hero-copy">Explore three essential UML diagrams through clear theory, labelled drawings, and a connected Library Management System example.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#overview">Explore diagrams <span>↘</span></a><a class="btn btn-ghost" href="#walkthrough">View project example</a></div>
+        <div class="hero-meta"><div><strong>03</strong><span>UML diagrams</span></div><i></i><div><strong>01</strong><span>Connected project</span></div></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract UML diagram illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="float-card card-use"><span class="mini-icon">◎</span><b>Use Case</b><small>System behavior</small></div>
+        <div class="float-card card-class"><span class="mini-icon">▤</span><b>Class</b><small>System structure</small></div>
+        <div class="float-card card-seq"><span class="mini-icon">↕</span><b>Sequence</b><small>Object interaction</small></div>
+        <div class="core"><div class="core-inner">UML<span>MAP</span></div></div>
+        <svg class="connectors" viewBox="0 0 500 420" aria-hidden="true"><path d="M250 210 L120 105 M250 210 L390 105 M250 210 L365 330" /><circle cx="120" cy="105" r="5"/><circle cx="390" cy="105" r="5"/><circle cx="365" cy="330" r="5"/></svg>
+      </div>
+      <div class="hero-bottom">A practical guide to Unified Modeling Language <span>SCROLL TO LEARN ↓</span></div>
+    </section>
+
+    <section class="section intro-section" id="overview">
+      <div class="section-kicker">START HERE / 01</div>
+      <div class="section-heading"><div><h2>What is <em>UML?</em></h2><p>Unified Modeling Language is a visual way to describe, design, and understand a software system.</p></div><div class="heading-note">A model makes complex software easier to discuss before and during development.</div></div>
+      <div class="info-strip"><div class="info-symbol">✳</div><p><b>Why use diagrams?</b> They help developers, clients, and team members understand system requirements, structure, and interactions using a common visual language.</p></div>
+      <div class="diagram-cards">
+        <a class="diagram-card purple" href="#usecase"><div class="card-top"><span>01 / BEHAVIOR</span><span>↗</span></div><div class="card-graphic use-mini"><span>Actor</span><i></i><b>System</b><i></i><span>Action</span></div><h3>Use Case Diagram</h3><p>Shows what the system does and who interacts with it.</p><div class="card-link">Explore diagram <b>→</b></div></a>
+        <a class="diagram-card blue" href="#class"><div class="card-top"><span>02 / STRUCTURE</span><span>↗</span></div><div class="card-graphic class-mini"><div>Class name<hr>Attributes<hr>Methods</div><div>Class name<hr>Attributes<hr>Methods</div></div><h3>Class Diagram</h3><p>Shows classes, their details, and relationships.</p><div class="card-link">Explore diagram <b>→</b></div></a>
+        <a class="diagram-card orange" href="#sequence"><div class="card-top"><span>03 / INTERACTION</span><span>↗</span></div><div class="card-graphic seq-mini"><i></i><i></i><i></i><b>→ →</b></div><h3>Sequence Diagram</h3><p>Shows how objects communicate over time.</p><div class="card-link">Explore diagram <b>→</b></div></a>
+      </div>
+    </section>
+
+    <section class="section diagram-section" id="usecase">
+      <div class="section-kicker">DIAGRAM 01 / BEHAVIOR MODEL</div>
+      <div class="section-heading"><div><h2>Use Case <em>Diagram</em></h2><p>Understand the system from the user's point of view.</p></div><span class="page-ref">PDF REFERENCE · PAGES 1–3</span></div>
+      <div class="two-col">
+        <article class="theory-panel">
+          <span class="label">THEORY</span><h3>What does it explain?</h3>
+          <p>A Use Case Diagram represents the functional requirements of a system. It shows the external users or other systems (actors) and the services (use cases) they can access.</p>
+          <ul class="feature-list"><li><b>Actor:</b> A role played by a user or an external system.</li><li><b>Use case:</b> A function or service provided by the system, shown as an oval.</li><li><b>System boundary:</b> A rectangle that defines what is inside the system.</li><li><b>Association:</b> A line showing communication between an actor and a use case.</li></ul>
+          <div class="tip"><b>Remember</b><span>Use case diagrams focus on <em>what</em> the system does, not the internal code or implementation.</span></div>
+        </article>
+        <article class="drawing-panel"><div class="panel-head"><div><span class="label">DIAGRAM DRAWING</span><h3>Library Management System</h3></div><span class="tag">EXAMPLE A</span></div>
+          <div class="svg-wrap"><svg viewBox="0 0 760 440" role="img" aria-label="Use case diagram for a library management system">
+            <defs><marker id="arr1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#75819a"/></marker></defs>
+            <rect x="205" y="28" width="360" height="380" rx="12" fill="#f8f7ff" stroke="#8c78df" stroke-width="2"/>
+            <text x="385" y="55" text-anchor="middle" class="svg-title">Library Management System</text>
+            <g class="actor" transform="translate(95 175)"><circle cx="0" cy="0" r="13"/><path d="M0 13 V62 M-25 32 H25 M0 62 L-22 92 M0 62 L22 92"/></g><text x="95" y="292" text-anchor="middle" class="svg-label">Member</text>
+            <g class="actor" transform="translate(665 175)"><circle cx="0" cy="0" r="13"/><path d="M0 13 V62 M-25 32 H25 M0 62 L-22 92 M0 62 L22 92"/></g><text x="665" y="292" text-anchor="middle" class="svg-label">Librarian</text>
+            <g class="usecase"><ellipse cx="385" cy="112" rx="95" ry="27"/><text x="385" y="117" text-anchor="middle">Search Book</text><ellipse cx="385" cy="190" rx="95" ry="27"/><text x="385" y="195" text-anchor="middle">Borrow Book</text><ellipse cx="385" cy="268" rx="95" ry="27"/><text x="385" y="273" text-anchor="middle">Return Book</text><ellipse cx="385" cy="346" rx="95" ry="27"/><text x="385" y="351" text-anchor="middle">Manage Books</text></g>
+            <g class="association"><path d="M120 175 L290 112 M120 190 L290 190 M120 205 L290 268 M640 190 L480 346 M640 205 L480 268"/></g>
+          </svg></div>
+          <div class="diagram-caption"><span>○ Actor</span><span>⬭ Use case</span><span>— Association</span><span>▱ System boundary</span></div>
+        </article>
+      </div>
+      <div class="steps-row"><div><span>01</span><b>Identify actors</b><p>Who uses or interacts with the system?</p></div><div><span>02</span><b>List use cases</b><p>What tasks should the system provide?</p></div><div><span>03</span><b>Connect them</b><p>Draw associations inside the boundary.</p></div></div>
+    </section>
+
+    <section class="section diagram-section alt-bg" id="class">
+      <div class="section-kicker">DIAGRAM 02 / STRUCTURAL MODEL</div>
+      <div class="section-heading"><div><h2>Class <em>Diagram</em></h2><p>See the building blocks and relationships of the software.</p></div><span class="page-ref">PDF REFERENCE · PAGES 5–10</span></div>
+      <div class="two-col">
+        <article class="theory-panel">
+          <span class="label">THEORY</span><h3>What does it explain?</h3>
+          <p>A Class Diagram describes the static structure of a system. It represents classes, their attributes, operations, and the relationships among them.</p>
+          <ul class="feature-list"><li><b>Class:</b> A blueprint for creating objects.</li><li><b>Attributes:</b> Data or properties of a class.</li><li><b>Operations:</b> Behaviors or methods provided by a class.</li><li><b>Association:</b> A relationship between instances of classes.</li><li><b>Multiplicity:</b> Indicates how many objects can participate in a relationship (for example, 1 or *).</li></ul>
+          <div class="tip"><b>Remember</b><span>The PDF also introduces aggregation (shared part–whole), composition (strong part–whole), and generalization (inheritance).</span></div>
+        </article>
+        <article class="drawing-panel"><div class="panel-head"><div><span class="label">DIAGRAM DRAWING</span><h3>Library Management System</h3></div><span class="tag">EXAMPLE B</span></div>
+          <div class="svg-wrap"><svg viewBox="0 0 760 440" role="img" aria-label="Class diagram for a library management system">
+            <defs><marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#75819a"/></marker></defs>
+            <g class="classbox"><rect x="35" y="55" width="190" height="120" rx="5"/><path d="M35 91 H225 M35 132 H225"/><text x="130" y="80" text-anchor="middle" class="class-name">Member</text><text x="48" y="111">- memberId: int</text><text x="48" y="126">- name: String</text><text x="48" y="151">+ borrowBook()</text><text x="48" y="166">+ returnBook()</text>
+            <rect x="285" y="55" width="190" height="120" rx="5"/><path d="M285 91 H475 M285 132 H475"/><text x="380" y="80" text-anchor="middle" class="class-name">Loan</text><text x="298" y="111">- loanDate: Date</text><text x="298" y="126">- dueDate: Date</text><text x="298" y="151">+ createLoan()</text><text x="298" y="166">+ closeLoan()</text>
+            <rect x="535" y="55" width="190" height="120" rx="5"/><path d="M535 91 H725 M535 132 H725"/><text x="630" y="80" text-anchor="middle" class="class-name">Book</text><text x="548" y="111">- bookId: int</text><text x="548" y="126">- title: String</text><text x="548" y="151">+ checkAvailability()</text><text x="548" y="166">+ updateStatus()</text>
+            <rect x="285" y="285" width="190" height="112" rx="5"/><path d="M285 321 H475 M285 354 H475"/><text x="380" y="310" text-anchor="middle" class="class-name">Librarian</text><text x="298" y="341">- staffId: int</text><text x="298" y="369">+ addBook()</text><text x="298" y="384">+ removeBook()</text></g>
+            <g class="class-lines"><path d="M225 115 H285 M475 115 H535 M380 175 V285"/><text x="238" y="104" class="multiplicity">1</text><text x="269" y="104" class="multiplicity">*</text><text x="488" y="104" class="multiplicity">*</text><text x="519" y="104" class="multiplicity">1</text><text x="391" y="195" class="multiplicity">1</text><text x="391" y="274" class="multiplicity">*</text></g>
+          </svg></div>
+          <div class="diagram-caption"><span>▣ Class compartments</span><span>— Association</span><span>1 / * Multiplicity</span></div>
+        </article>
+      </div>
+      <div class="note-box"><b>How to read the drawing:</b> A Member can have multiple Loan records. Each Loan refers to a Book. A Librarian manages book records. The multiplicity marks show the example relationships.</div>
+    </section>
+
+    <section class="section diagram-section" id="sequence">
+      <div class="section-kicker">DIAGRAM 03 / INTERACTION MODEL</div>
+      <div class="section-heading"><div><h2>Sequence <em>Diagram</em></h2><p>Follow messages between objects in time order.</p></div><span class="page-ref">PDF REFERENCE · PAGES 11–14</span></div>
+      <div class="two-col">
+        <article class="theory-panel">
+          <span class="label">THEORY</span><h3>What does it explain?</h3>
+          <p>A Sequence Diagram describes how objects collaborate to perform a particular functionality or use case. It focuses on the order of messages exchanged over time.</p>
+          <ul class="feature-list"><li><b>Participant:</b> An actor or object taking part in the interaction.</li><li><b>Lifeline:</b> A vertical dashed line showing a participant over time.</li><li><b>Message:</b> An arrow representing communication or a method call.</li><li><b>Activation:</b> A narrow rectangle showing when an object is executing an operation.</li><li><b>Combined fragments:</b> <code>alt</code> can represent alternative flows and <code>loop</code> can represent repeated interactions.</li></ul>
+          <div class="tip"><b>Remember</b><span>Time flows from top to bottom. A class diagram shows structure; a sequence diagram shows how objects interact during execution.</span></div>
+        </article>
+        <article class="drawing-panel"><div class="panel-head"><div><span class="label">DIAGRAM DRAWING</span><h3>Borrow a Book — Message Flow</h3></div><span class="tag">EXAMPLE C</span></div>
+          <div class="svg-wrap"><svg viewBox="0 0 760 470" role="img" aria-label="Sequence diagram showing a member borrowing a book">
+            <g class="seq-head"><rect x="28" y="25" width="130" height="43" rx="6"/><text x="93" y="52" text-anchor="middle">:Member</text><rect x="215" y="25" width="145" height="43" rx="6"/><text x="287" y="52" text-anchor="middle">:LibraryUI</text><rect x="415" y="25" width="145" height="43" rx="6"/><text x="487" y="52" text-anchor="middle">:LoanService</text><rect x="615" y="25" width="120" height="43" rx="6"/><text x="675" y="52" text-anchor="middle">:Book</text></g>
+            <g class="lifelines"><path d="M93 68 V440 M287 68 V440 M487 68 V440 M675 68 V440"/></g>
+            <g class="activations"><rect x="86" y="100" width="14" height="36" rx="2"/><rect x="280" y="136" width="14" height="230" rx="2"/><rect x="480" y="195" width="14" height="135" rx="2"/><rect x="668" y="229" width="14" height="55" rx="2"/></g>
+            <g class="messages"><path d="M100 112 H280"/><text x="190" y="101" text-anchor="middle">requestBorrow(bookId)</text><path d="M294 165 H480"/><text x="387" y="154" text-anchor="middle">checkAvailability()</text><path d="M494 238 H668"/><text x="581" y="227" text-anchor="middle">isAvailable()</text><path d="M668 273 H494" class="return"/><text x="581" y="293" text-anchor="middle">available</text><path d="M480 315 H294" class="return"/><text x="387" y="306" text-anchor="middle">createLoan()</text><path d="M280 350 H100" class="return"/><text x="190" y="340" text-anchor="middle">borrowConfirmed</text></g>
+          </svg></div>
+          <div class="diagram-caption"><span>┊ Lifeline</span><span>▯ Activation</span><span>→ Message</span><span>⇢ Return message</span></div>
+        </article>
+      </div>
+      <div class="steps-row"><div><span>01</span><b>Read top to bottom</b><p>Messages occur in chronological order.</p></div><div><span>02</span><b>Follow the arrows</b><p>Each arrow is a call or returned response.</p></div><div><span>03</span><b>Check activations</b><p>They show when an object is performing work.</p></div></div>
+    </section>
+
+
+    <section class="section deep-dive-section" id="details">
+      <div class="section-kicker">DETAILED NOTES / 02</div>
+      <div class="section-heading"><div><h2>Understand the <em>details.</em></h2><p>Important concepts from the supplied Software Modeling – UML lecture slides, explained with the same Library Management System case study.</p></div><span class="page-ref">LECTURE-BASED THEORY</span></div>
+      <div class="detail-grid">
+        <article class="detail-card"><span class="detail-number">01 · USE CASE</span><h3>Use case flow and branching</h3><p>A use case describes a service or task from the viewpoint of an actor. A basic flow represents the normal sequence of steps. A branch can describe an alternative or exceptional path.</p><div class="example-callout"><b>Library example</b><p><strong>Normal flow:</strong> Member searches for a book → selects an available book → submits a borrow request → receives confirmation.</p><p><strong>Alternative flow:</strong> If the book is unavailable, the system informs the member and the borrowing process does not continue.</p></div><ul><li><b>Actor:</b> An external role that interacts with the system.</li><li><b>Use case:</b> A goal-oriented service provided by the system.</li><li><b>Boundary:</b> Separates system functionality from external actors.</li><li><b>Branch:</b> Shows an alternative path that may occur during the process.</li></ul></article>
+        <article class="detail-card"><span class="detail-number">02 · CLASS</span><h3>Class structure and notation</h3><p>A class is drawn as a rectangle, commonly divided into three compartments: class name, attributes, and operations. An operation is written with its parameters and return type.</p><div class="notation-sample"><b>Book</b><span>--------------------</span><code>- bookId: int</code><code>- title: String</code><span>--------------------</span><code>+ checkAvailability(): boolean</code><code>+ updateStatus(): void</code></div><ul><li><b>Visibility:</b> <code>+</code> public, <code>-</code> private.</li><li><b>Association:</b> A relationship between instances of two classes.</li><li><b>Multiplicity:</b> Indicates how many instances may participate, such as <code>1</code> or <code>*</code>.</li><li><b>Association label and role:</b> Clarify the relationship name and the role played by each class.</li></ul></article>
+        <article class="detail-card"><span class="detail-number">03 · CLASS RELATIONSHIPS</span><h3>Special relationships</h3><div class="relationship-list"><div><b>Reflexive association</b><p>A class can be associated with itself. Example: a Member may refer another Member.</p></div><div><b>Directionality</b><p>Associations are normally bidirectional; an arrow can restrict navigation to one direction.</p></div><div><b>Aggregation</b><p>A part–whole relationship in which parts may be shared by different wholes. Example: an Address may be shared by more than one Order.</p></div><div><b>Composition</b><p>A strong part–whole relationship in which a part belongs to one whole and is not shared. Example: Rooms created and owned by a Building.</p></div><div><b>Generalization</b><p>Represents specialization using inheritance: subclasses extend a common superclass.</p></div><div><b>Interface</b><p>Describes a visible behaviour contract that different kinds of objects can provide.</p></div></div><p class="small-note">These relationship concepts are covered in the supplied PDF's Class Diagram slides (pages 6–10).</p></article>
+        <article class="detail-card"><span class="detail-number">04 · SEQUENCE</span><h3>Interaction during execution</h3><p>A class diagram alone does not explain how objects collaborate to complete a particular use case. A sequence diagram adds the time-ordered messages exchanged during execution.</p><ul><li><b>Participant:</b> Actor or object taking part in the interaction.</li><li><b>Lifeline:</b> Dashed vertical line showing the participant's existence during the interaction.</li><li><b>Message:</b> Communication or method call from one participant to another.</li><li><b>Activation:</b> Rectangle showing the period when an object is executing an operation.</li><li><b>Return message:</b> Shows a response returned to the caller.</li></ul><div class="example-callout"><b>Library example</b><p><code>Member → LibraryUI: requestBorrow(bookId)</code></p><p><code>LibraryUI → LoanService: checkAvailability()</code></p><p><code>LoanService → Book: isAvailable()</code></p></div></article>
+        <article class="detail-card"><span class="detail-number">05 · SEQUENCE</span><h3>Alternative and repeated interactions</h3><p>Sequence diagrams can represent more than one possible path and repeated messages.</p><div class="relationship-list"><div><b>Alternative fragment — alt</b><p>Used when one of multiple guarded paths is selected.</p><p><strong>[available]</strong> Create loan and confirm borrowing.</p><p><strong>[not available]</strong> Show an unavailable message.</p></div><div><b>Loop fragment — loop</b><p>Used to show repeated interactions, such as checking several books or processing each item in a member's request.</p></div></div><p class="small-note">The supplied slides introduce alternative/optional interactions and iterative interactions on pages 13–14.</p></article>
+        <article class="detail-card"><span class="detail-number">06 · DESIGN CHECK</span><h3>Keep diagrams consistent</h3><p>The sequence diagram should agree with the class diagram. A message that calls an operation should make sense for the receiving object and its class responsibilities.</p><ul><li>Check that each participant represents a meaningful actor or object.</li><li>Check that a called operation belongs to the receiving object's class.</li><li>Keep message order consistent with the use case flow.</li><li>Use multiplicity values that match the intended real-world relationship.</li></ul><div class="tip"><b>Important connection</b><span>Use Case = required behaviour; Class = static structure; Sequence = object collaboration during execution.</span></div></article>
+      </div>
+    </section>
+    <section class="section project-walkthrough" id="walkthrough">
+      <div class="section-kicker">CASE STUDY / COMPLETE WALKTHROUGH</div><div class="section-heading"><div><h2>Library Management <em>System.</em></h2><p>One consistent project is used to demonstrate all three selected diagrams.</p></div><span class="page-ref">PROJECT EXAMPLE</span></div>
+      <div class="walkthrough-intro"><div><span class="label">PROBLEM STATEMENT</span><h3>Why is the system needed?</h3><p>A library needs to maintain book information, allow members to search for books, record borrowing and returning activities, and let librarians manage the collection. The UML models help describe the requirements, design the classes, and explain the runtime interaction.</p></div><div class="objective-box"><b>Project objectives</b><ul><li>Search for books by title or identifier.</li><li>Check whether a book is available.</li><li>Record a borrowing transaction.</li><li>Return books and update their status.</li><li>Allow librarians to maintain book records.</li></ul></div></div>
+      <div class="walkthrough-grid"><article><span>MODEL 01</span><h3>Requirements view</h3><p><b>Actors:</b> Member and Librarian.</p><p><b>Member use cases:</b> Search Book, Borrow Book, Return Book.</p><p><b>Librarian use case:</b> Manage Books.</p><p>This model helps identify the services that the system must provide to external users.</p></article><article><span>MODEL 02</span><h3>Structural view</h3><p><b>Member:</b> memberId, name, borrowBook(), returnBook().</p><p><b>Loan:</b> loanDate, dueDate, createLoan(), closeLoan().</p><p><b>Book:</b> bookId, title, checkAvailability(), updateStatus().</p><p><b>Librarian:</b> staffId, addBook(), removeBook().</p><p>The associations connect the objects that collaborate in the library domain.</p></article><article><span>MODEL 03</span><h3>Behaviour over time</h3><ol><li>Member submits a borrowing request.</li><li>Library UI forwards the request to Loan Service.</li><li>Loan Service asks Book to check availability.</li><li>If available, a Loan record is created.</li><li>The member receives confirmation; otherwise, an unavailable message is shown.</li></ol></article></div>
+      <div class="consistency-banner"><b>Consistency rule:</b> The Borrow Book use case is the goal, the Member/Book/Loan classes provide the structure, and the sequence diagram shows how their objects collaborate to achieve that goal.</div>
+    </section>
+    <section class="section reference-section" id="references">
+      <div class="section-kicker">ACADEMIC SUPPORT / 05</div><div class="section-heading"><div><h2>References & <em>conclusion.</em></h2><p>Source material and the key learning outcome of this website.</p></div></div>
+      <div class="reference-layout"><article class="reference-card"><span class="label">PRIMARY SOURCE</span><h3>Software Modeling – UML</h3><p>Lecture slides supplied for this assignment.</p><ul><li>Use Case Diagrams: slides/pages 1–3.</li><li>Class Diagrams: slides/pages 5–10.</li><li>Sequence Diagrams: slides/pages 11–14.</li></ul></article><article class="reference-card"><span class="label">BOOK REFERENCED IN THE SLIDES</span><h3>Lethbridge & Laganière (2005)</h3><p><em>Object-Oriented Software Engineering: Practical Software Development using UML and Java.</em></p><p>The lecture slides identify this book as a source of slide material.</p></article></div>
+      <div class="conclusion-box"><span class="label">CONCLUSION</span><h3>Three diagrams, three complementary views.</h3><p>The Use Case Diagram explains the services a system offers to its actors. The Class Diagram describes the static structure of classes and their relationships. The Sequence Diagram explains how objects exchange messages over time to complete a use case. Used together, these diagrams provide a clearer understanding of software requirements, design, and behaviour.</p></div>
+    </section>
+
+    <section class="section project-section" id="project">
+      <div class="section-kicker">PUT IT TOGETHER / PROJECT</div>
+      <div class="project-heading"><div><h2>One project.<br><em>Three perspectives.</em></h2><p>Library Management System — a simple example that connects all three UML diagrams.</p></div><div class="project-badge">CASE STUDY <b>01</b></div></div>
+      <div class="project-summary"><div class="project-icon">▤</div><div><h3>Project objective</h3><p>Build a system where members can search, borrow, and return books, while librarians can manage book information and loan records.</p></div></div>
+      <div class="project-tabs" role="tablist"><button class="project-tab active" data-tab="p-use" role="tab">01 · Use Case</button><button class="project-tab" data-tab="p-class" role="tab">02 · Class</button><button class="project-tab" data-tab="p-seq" role="tab">03 · Sequence</button></div>
+      <div class="project-content active" id="p-use"><div><span class="label">PROJECT APPLICATION</span><h3>What can each user do?</h3><p>The Member actor searches for books, borrows available books, and returns borrowed books. The Librarian actor manages the book collection and processes book records.</p><ul><li>Member → Search Book</li><li>Member → Borrow Book</li><li>Member → Return Book</li><li>Librarian → Manage Books</li></ul></div><div class="project-visual"><div class="mini-boundary"><b>Library Management System</b><span>Search Book</span><span>Borrow Book</span><span>Return Book</span><span>Manage Books</span></div></div></div>
+      <div class="project-content" id="p-class"><div><span class="label">PROJECT APPLICATION</span><h3>Which classes are needed?</h3><p>The system can be organized around Member, Book, Loan, and Librarian classes. Attributes store information, while methods define the actions each class can perform.</p><ul><li>Member: memberId, name, borrowBook(), returnBook()</li><li>Book: bookId, title, checkAvailability()</li><li>Loan: loanDate, dueDate, createLoan()</li><li>Librarian: staffId, addBook(), removeBook()</li></ul></div><div class="project-visual class-visual"><div>Member<br><small>memberId · name</small></div><b>↔</b><div>Loan<br><small>loanDate · dueDate</small></div><b>↔</b><div>Book<br><small>bookId · title</small></div></div></div>
+      <div class="project-content" id="p-seq"><div><span class="label">PROJECT APPLICATION</span><h3>What happens when a member borrows a book?</h3><p>The member sends a borrow request. The user interface forwards it to the loan service. The service checks book availability, creates a loan, and returns a confirmation.</p><ol><li>Member requests to borrow a book.</li><li>Library UI asks the Loan Service to check availability.</li><li>Loan Service checks the Book.</li><li>If available, the service creates a loan.</li><li>The UI confirms the borrowing request.</li></ol></div><div class="project-visual flow-visual"><span>Member</span><i>↓ Borrow request</i><span>Library UI</span><i>↓ Check availability</i><span>Loan Service</span><i>↓ Check book</i><span>Book</span><i>↑ Availability result</i><strong>Borrowing confirmed</strong></div></div>
+    </section>
+
+    <section class="section recap-section">
+      <div class="section-kicker">QUICK REVISION / 06</div><h2>Know the <em>difference.</em></h2>
+      <div class="table-wrap"><table><thead><tr><th>Diagram</th><th>Main focus</th><th>Key question</th><th>Typical elements</th></tr></thead><tbody><tr><td><b>Use Case</b></td><td>System functionality</td><td>Who uses the system, and what can they do?</td><td>Actors, use cases, boundary</td></tr><tr><td><b>Class</b></td><td>Static structure</td><td>What classes exist and how are they related?</td><td>Classes, attributes, operations, associations</td></tr><tr><td><b>Sequence</b></td><td>Object interaction over time</td><td>How do objects communicate to complete a task?</td><td>Participants, lifelines, messages, activations</td></tr></tbody></table></div>
+      <div class="closing-quote">“A good model makes the invisible structure of software easier to see.”</div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">U</span><span>UML<span class="brand-light">Studio</span></span></a><p>Software Modeling · UML Learning Website</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

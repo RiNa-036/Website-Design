@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#101f32"/><stop offset=".55" stop-color="#17364b"/><stop offset="1" stop-color="#102b40"/>
+ </linearGradient>
+ <radialGradient id="glow"><stop stop-color="#69b8c0" stop-opacity=".35"/><stop offset="1" stop-color="#69b8c0" stop-opacity="0"/></radialGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9ad9d8" stop-opacity=".5"/><stop offset="1" stop-color="#7a9bd2" stop-opacity=".08"/></linearGradient>
+ <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#d8eef2" stroke-opacity=".055" stroke-width="1"/></pattern>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<rect width="1920" height="1080" fill="url(#grid)"/>
+<circle cx="1470" cy="410" r="620" fill="url(#glow)"/>
+<circle cx="1500" cy="470" r="290" fill="none" stroke="#8bc9cf" stroke-opacity=".19" stroke-width="1.5"/>
+<circle cx="1500" cy="470" r="390" fill="none" stroke="#8bc9cf" stroke-opacity=".12" stroke-width="1.5" stroke-dasharray="5 13"/>
+<circle cx="1500" cy="470" r="490" fill="none" stroke="#8bc9cf" stroke-opacity=".09" stroke-width="1"/>
+<g fill="none" stroke="url(#line)" stroke-width="2">
+ <path d="M1040 170L1240 300L1440 210L1650 360L1840 250"/>
+ <path d="M1120 720L1310 590L1510 690L1710 550L1900 660"/>
+ <path d="M1240 300L1310 590M1440 210L1510 690M1650 360L1710 550"/>
+ <path d="M980 470L1240 300L1510 470L1710 550L1880 850"/>
+</g>
+<g fill="#a9dadd">
+ <circle cx="1240" cy="300" r="6"/><circle cx="1440" cy="210" r="5"/><circle cx="1650" cy="360" r="7"/>
+ <circle cx="1310" cy="590" r="5"/><circle cx="1510" cy="690" r="7"/><circle cx="1710" cy="550" r="5"/>
+ <circle cx="1510" cy="470" r="9"/>
+</g>
+<g transform="translate(1500 470)" fill="none" stroke="#9ed2d5" stroke-opacity=".55">
+ <circle r="112" stroke-width="1.5"/><circle r="78" stroke-width="1" stroke-dasharray="4 8"/>
+ <path d="M-112 0H112M0-112V112" stroke-opacity=".25"/>
+ <rect x="-34" y="-34" width="68" height="68" rx="16" stroke-width="2"/>
+</g>
+<rect width="1920" height="1080" fill="url(#bg)" opacity=".08"/>
+</svg>
