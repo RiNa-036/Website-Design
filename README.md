@@ -1,5 +1,8 @@
 UML STUDIO — 20-MARK WEBSITE ASSIGNMENT
 
+Name:Rina Akter
+ID:IT24036
+
 HOW TO RUN
 1. Extract this ZIP file.
 2. Open the UML_Diagram_Explorer folder.
